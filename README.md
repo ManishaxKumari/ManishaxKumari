@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Manisha Kumari</h1>
 <h3 align="center">A passionate Software developer from India</h3>
 
-- 🔭 I’m currently working on [Restaurant Reccommendation system](https://github.com/ManishaxKumari/Restaurant-Recommendation-System)
-
 - 🌱 I’m currently learning **Machine learning**
 
 - 👯 I’m looking to collaborate on **Any interesting project**
